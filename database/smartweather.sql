@@ -1,0 +1,24 @@
+CREATE DATABASE IF NOT EXISTS smartweather;
+USE smartweather;
+
+CREATE TABLE IF NOT EXISTS favorite_cities (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city_name VARCHAR(100) NOT NULL UNIQUE,
+    added_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS search_history (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city_name VARCHAR(100) NOT NULL,
+    searched_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS weather_observations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city_name VARCHAR(100) NOT NULL,
+    temperature DOUBLE,
+    humidity INT,
+    wind_speed DOUBLE,
+    description VARCHAR(100),
+    observed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
