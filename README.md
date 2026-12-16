@@ -12,7 +12,7 @@ A desktop weather app built with **Java Swing**, **OpenWeatherMap** and **MySQL*
 - Missing API values are shown as N/A, never made up
 
 ## Technologies
-Java 17+, Swing, org.json, MySQL + JDBC (Connector/J), OpenWeatherMap API, Eclipse IDE
+Java 22, Swing, org.json, MySQL + JDBC (Connector/J), OpenWeatherMap API, Eclipse IDE
 
 ## Screenshots
 ![Dashboard](screenshots/dashboard.png)
